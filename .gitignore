@@ -1,0 +1,15 @@
+/.env
+/.local-runtime/
+/vendor/
+/storage/*.sqlite
+/storage/*.sqlite-*
+/homehistory-application.zip
+/homehistory-web.zip
+/storage/uploads/*
+!/storage/uploads/.gitkeep
+/storage/logs/*
+!/storage/logs/.gitkeep
+/storage/exports/*
+!/storage/exports/.gitkeep
+.DS_Store
+
